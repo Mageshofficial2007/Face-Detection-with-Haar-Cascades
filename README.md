@@ -98,6 +98,7 @@ The detected faces and eyes are highlighted using rectangular bounding boxes.
 - Object Tracking
 
 ## program :
+
 ```python
 import cv2
 import numpy as np
@@ -111,7 +112,10 @@ plt.title("Original Image")
 plt.axis('on')
 plt.show()
 ```
+
 <img width="1143" height="556" alt="image" src="https://github.com/user-attachments/assets/51f566de-bfad-44c4-9c05-ef2e98bd8de8" />
+
+
 ```python
 # Step 4: Set the pixels to display the ROI (Region of Interest)
 # Define the coordinates for the Region of Interest (ROI)
@@ -132,7 +136,10 @@ plt.title("Segmented ROI")
 plt.axis('off')
 plt.show()
 ```
+
 <img width="925" height="517" alt="image" src="https://github.com/user-attachments/assets/678f53ad-bd23-4fe8-87f1-67f648ef9bcd" />
+
+
 ```python
 import cv2
 import numpy as np
@@ -145,6 +152,7 @@ plt.imshow(image_rgb)
 plt.title("Original Image")
 plt.axis('off')
 ```
+
 <img width="1260" height="568" alt="image" src="https://github.com/user-attachments/assets/cdfb87d1-6baa-4397-a98f-feac4c9a477b" />
 
 <img width="1401" height="913" alt="image" src="https://github.com/user-attachments/assets/1931104b-3e19-4f1f-9525-1884c77fb087" />
